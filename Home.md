@@ -13,9 +13,10 @@ Data Source link : [https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz](https
 
 
 
-<details open>
-<summary>Install</summary>
 
+# Demonstration
+
+**Install**
 ```bash
 git clone https://github.com/MoodangE/MoodangE_tracking  # clone
 cd MoodangE_tracking
@@ -84,12 +85,11 @@ YOLOv5 [release](https://github.com/ultralytics/yolov5/releases) and saving resu
    python tracking_location.py --weights best_1107.pt --data yolov5/customDataset/gachon_road.yaml --source 0 --view-img
    ```
 
-</details>
 
 <br/>
 
-<details open>
-<summary>Train</summary>
+
+**Train**
 
 1. Change wandb run name in `yolov5/train.py`
 
@@ -100,7 +100,6 @@ YOLOv5 [release](https://github.com/ultralytics/yolov5/releases) and saving resu
    python train.py --img 1920 --batch 4 --epochs 100 --data customDataset/gachon_road.yaml --cfg models/yolov5s.yaml --weights weights/yolov5s.pt
    ```
 
-</details>
 
 <br/>
 
