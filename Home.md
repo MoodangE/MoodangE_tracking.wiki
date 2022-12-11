@@ -1,9 +1,9 @@
-# MoodangE
+# What is 'MoodangE' ?
 ‘**MoodangE**’ is a project to inform students of the location and congestion of Gachon University's eco-bus.
 
 # Introduction
 
-Gachon University has an eco-bus called 'Moodang'."Mudang" is a means of transportation in school that many students use.However, the convenience function (notification) is not configured compared to the user.We decided to conduct this project to identify the location of these convenience functions with only one monocular camera and to inform users of the location.
+Gachon University has an eco-bus called 'Moodang'. "Moodang" is a means of transportation in school that many students use. However, the convenience function (notification) is not configured compared to the user. We decided to conduct this project to identify the location of these convenience functions with only one monocular camera and to inform users of the location.
 
 # Dataset
 
