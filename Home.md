@@ -9,7 +9,7 @@ Gachon University has an eco-bus called 'Moodang'. "Moodang" is a means of trans
 
 Forty-six images and images were divided into frames to generate images. The created image was directly labeled to create a dataset.
 
-Data Source link : [https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz](https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz)
+Download dataset link : [https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz](https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz)
 
 
 
