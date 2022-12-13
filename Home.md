@@ -54,20 +54,6 @@ YOLOv5 [release](https://github.com/ultralytics/yolov5/releases) and saving resu
    ```bash
    python tracking_cam.py --weights "path/custom_weight.pt" --data "path/custom_yaml.yaml" --source "path\vide.mp4" --view-img
    ```
-
-<br/>
-
-**Test Command (Detecting information)**
-- Save Results (Detecting information) as Image Using '_custom weights_'
-   ```bash
-   python tracking_cam.py --weights best_1107.pt --data yolov5/customDataset/gachon_road.yaml --source 0 --view-img
-   ```
-
-- Save Result (Detecting information) as Text Using '_custom weights_'
-   ```bash
-   python tracking_location.py --weights best_1107.pt --data yolov5/customDataset/gachon_road.yaml --source 0 --view-img
-   ```
-
 <br/>
 
 **Test Command (Prediction of Gachon University's Location)**
