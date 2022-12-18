@@ -11,7 +11,10 @@ Forty-six images and images were divided into frames to generate images. The cre
 
 Download dataset link : [https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz](https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz)
 
-
+# Youtube
+Our project introduce videos.
+- [Graduation Project 1](https://youtu.be/Z9AtBayaxu8)
+- [Graduation Project 2](https://youtu.be/66w46SFHL2k)
 
 
 # Demonstration
