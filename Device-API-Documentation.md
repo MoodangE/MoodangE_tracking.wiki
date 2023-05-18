@@ -2,7 +2,7 @@
 
 This function parses command-line arguments and returns the parsed options.
 
-### Parameters
+### YOLOv5 Parameters
 
 - `--weights` (default: 'best.pt'): Path to the model file(s).
 - `--source` (default: 'yolov5/data/images'): File, directory, URL, or glob to the source image(s) or video(s). Use '0' for webcam.
@@ -35,7 +35,7 @@ The following parameters are specific to the SORT algorithm for object tracking:
 - `--sort-min-hits` (default: 2): Start tracking an object only after it has been detected a certain number of times.
 - `--sort-iou-thresh` (default: 0.1): Intersection-over-Union (IoU) threshold between two frames for association.
 
-### Detecting Description Parameters
+### Location Prediction Parameters
 
 The following parameters are specific to detecting description:
 
@@ -51,7 +51,7 @@ The following parameters are specific to detecting description:
 
 This function parses command-line arguments and returns the parsed options.
 
-### Parameters
+### YOLOv5 Parameters
 
 - `--weights` (default: 'best.pt'): Path(s) to the model.
 - `--source` (default: 'yolov5/data/images'): File, directory, URL, or glob for the input source. Use '0' for webcam.
@@ -75,7 +75,7 @@ The following parameters are specific to the SORT algorithm for object tracking:
 - `--sort-min-hits` (default: 2): Start tracking an object only after it has been detected a certain number of times.
 - `--sort-iou-thresh` (default: 0.1): Intersection-over-Union (IoU) threshold between two frames for association.
 
-### Detecting Description Parameters
+### Location Prediction Parameters
 
 The following parameters are specific to detecting description:
 
@@ -91,7 +91,7 @@ The following parameters are specific to detecting description:
 
 This function parses command-line arguments and returns the parsed options.
 
-### Parameters
+### YOLOv5 Parameters
 
 - `--weights` (default: 'yolov5/yolov5s.pt'): Path(s) to the model.
 - `--source` (default: 'yolov5/data/images'): File, directory, URL, or glob for the input source. Use '0' for webcam.
@@ -124,7 +124,7 @@ The following parameters are specific to the SORT algorithm for object tracking:
 - `--sort-min-hits` (default: 2): Start tracking an object only after it has been detected a certain number of times.
 - `--sort-iou-thresh` (default: 0.1): Intersection-over-Union (IoU) threshold between two frames for association.
 
-### Detecting Description Parameters
+### Congestion Calculate Parameters
 
 The following parameters are specific to detecting description:
 
@@ -139,7 +139,7 @@ The following parameters are specific to detecting description:
 
 This function parses command-line arguments and returns the parsed options.
 
-### Parameters
+### YOLOv5 Parameters
 
 - `--weights` (default: 'yolov5/yolov5s.pt'): Path(s) to the model.
 - `--source` (default: 'yolov5/data/images'): File, directory, URL, or glob for the input source. Use '0' for webcam.
@@ -163,7 +163,7 @@ The following parameters are specific to the SORT algorithm for object tracking:
 - `--sort-min-hits` (default: 2): Start tracking an object only after it has been detected a certain number of times.
 - `--sort-iou-thresh` (default: 0.1): Intersection-over-Union (IoU) threshold between two frames for association.
 
-### Detecting Description Parameters
+### Congestion Calculate Parameters
 
 The following parameters are specific to detecting description:
 
