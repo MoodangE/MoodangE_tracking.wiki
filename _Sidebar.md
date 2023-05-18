@@ -17,4 +17,4 @@
 # Web Page
  1. [Starting Guide](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-Starting-Guide)
  2. [API Documentation](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-API-Documentation)
-> * [Friebase Hosting](https://github.com/MoodangE/MoodangE_tracking/wiki/Firebase-Hosting)
+> * [Firebase Hosting](https://github.com/MoodangE/MoodangE_tracking/wiki/Firebase-Hosting)
