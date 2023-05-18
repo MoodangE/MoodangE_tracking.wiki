@@ -11,14 +11,15 @@ YOLOv5: [https://docs.ultralytics.com/yolov5/](https://docs.ultralytics.com/yolo
  6. After the installation is complete, configure the environment variables. Open the system's "Environment Variables" settings and add the CUDA-related paths to the PATH variable.
  7. To verify the installation, open a command prompt or terminal and run nvcc --version to check the CUDA compiler version.
 
-## 2. Clone Our Git Repository
+## 2. Clone Our Git Repository (Using Download .zip)
  1. Go to the desired repository page on GitHub.
  2. On the repository page, click the "Code" button and select "Download ZIP" to download the repository.
  3. Extract the downloaded ZIP file to the desired location.
  4. Open a command prompt or terminal and navigate to the project's folder.
  5. Locate the requirements.txt file and copy it to the project's folder.
  6. In the command prompt or terminal, run the following command to install the required packages:
-### Code
+
+## 3. Clone Our Git Repository (Using Command)
 
   ```bash
 # Clone the repository
