@@ -1,2 +1,2 @@
-reference [https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5)
+reference [https://docs.ultralytics.com/yolov5/](https://docs.ultralytics.com/yolov5/)
 
