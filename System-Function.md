@@ -10,42 +10,42 @@ The sequence of implementations is described.
 
 물체 탐지는 오픈 소소인 YOLOv5를 기반으로 합니다.
 
-1. YOLOv5를 사용하여 탐지되는 물체의 bounding box를 얻습니다.
+1. Use YOLOv5 to obtain bounding boxes of detected objects.
 
     <img width="800" alt="detect1" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/3fc81b87-9d18-4214-8615-194d2223bad6">
     
-    해당 사진은 커스텀 데이터를 통해 학습된 모델이 학교 내부에 있는 물체들을 탐지하는 것을 확인 할 수 있다.
+    The corresponding picture may confirm that the model learned through custom data detects objects inside the school.
     
-2. 선제 조건으로 ID 값이 부여받기 위해서는 물체가 한번만 탐지되지 않고 여러번 인식이 되어야합니다.
-3. 물체의 bounding box를 SORT 알고리즘을 통해 같은 물체임을 인지하고 id값을 부여합니다.
+2. In order to be given an ID value as a pre-emptive condition, the object must be recognized several times, not only once.
+3. Recognize that the bounding box of an object is the same object through the SORT algorithm and give an id value.
 
     <img width="800" alt="yolov5_logo" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/fccdfb40-14f0-4801-a2c1-c25fd6a1872f">
     
-4. ID 값이 부여진 클래스들은 일정시간 동안 기록하고, 기록 결과를 위치 예측 알고리즘으로 전달합니다.
-5. 예측 알고리즘은 탐지한 클래스들의 종류와 빈도 등을 이용하여 위치 예측을 도출합니다.
-6. 도출한 결과를 버스의 id값과 같은 버스 정보와 버스의 노선 방향 정보와 함께 서버로 보냅니다.
-    
+4. Classes with ID values are recorded for a certain period of time and the recording results are delivered to the location prediction algorithm.
+5. The prediction algorithm derives location prediction using the type and frequency of the detected classes.
+6. Send the derived results to the server along with bus information such as the ID value of the bus and route direction information of the bus.
+
     <img width="400" alt="server1" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/c4dc71d1-b48a-47c5-a1d6-3656554d72bf">
 
-버스의 이동속도와 버스 주요 구간 사이 거리를 고려하여 실시간 업데이트를 위해서는 기록 시간과 전송주기는 **5초**가 가장 적절하다고 판단하였고, 실제 짧은 구간의 이동을 고려하였을 때 가장 위치 예측이 좋았습니다.
+Considering the travel speed of the bus and the distance between the main sections of the bus, it was judged that **5 s** was the most appropriate for real-time update, and the location prediction was the best considering the actual short-distance movement.
 
 ## Camera Type 2 Device
 
-우리는 Camera Type 1 Device에서 사용한 [오픈 소스](https://github.com/ultralytics/yolov5)[1]와 [오픈소스](https://github.com/abewley/sort)[2]를 결합하여 사용했습니다. 사람을 탐지하기 위해 사람 인식을 위한 데이터셋이 필요하였으나, 캠퍼스 내에서 촬영을 통한 데이터셋 제작은 개인정보 문제로 인하여 YOLOv5에서 제공하는 오픈 데이터셋인 [COCO 데이터셋](https://ultralytics.com/assets/coco128.zip)[4]을 사용했습니다. 이를 통해 학습한 가중치를 이용해 사람을 탐지하고 id값을 부여하여 탐지된 사람을 기록하도록 만들었습니다.
+We used a combination of [open source](https://github.com/ultralytics/yolov5) [1] and [open source](https://github.com/abewley/sort) [2] used by Camera Type 1 Device. Although human recognition datasets were needed to detect people, the creation of datasets by shooting on campus used [COCO dataset](https://ultralytics.com/assets/coco128.zip) [4], an open dataset provided by YOLOv5 due to privacy concerns. From this, we used the weights we learned to detect people and give them an id value to record the detected people.
 
-탐지되는 모습은 아래 사진과 같이 인식되는 것을 확인 할 수 있습니다.
+You can see that the detected appearance is recognized as shown in the picture below.
 
 <img width="800" alt="person_detect" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/f68b0a53-e7ae-4dc1-8b87-479f71b3f04f">
 
-정해진 시간 동안 탐지한 사람들의 ID값을 기록하고, 기록된 정보를 통해 기다리는 사람을 파악합니다. 파악한 사람에 대하여 혼잡도 분류에 따라 혼잡도 레벨과 수를 서버로 전송합니다.
+Record the ID values of the people who have been detected for a given time and identify the people who are waiting through the recorded information. The congestion level and number are sent to the server according to the congestion classification for the identified person.
 
-아래 사진과 같이 서버에 저장이 됩니다.
+It will be saved on the server as shown in the picture below.
 
 <img width="400" alt="server2" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/c1915f86-5265-444d-9783-1617fb75db5e">
 
 ## Server
 
-우리는 Google의 Firebase Realtime Database를 이용했습니다. 디바이스로 부터 받는 데이터의 크기가 크지 않고, 실시간으로 반영되는 real time이 중요하다고 판단하였습니다. 이러한 이유로 Firabase의 Firebase Database가 아닌 Reatlime Database을 선정하여 사용하였습니다.
+We used Google's Firebase Realtime Database. We judged that the size of the data received from the device is not large, and the real time reflected in real time is important. For this reason, we selected and used the Replime Database instead of the Firebase Database.
 
 Camera Type 1 Device와 Camera Type 2 Device는 서버와 소켓 통신을 이용하여 데이터를 송수신 받습니다.
 
