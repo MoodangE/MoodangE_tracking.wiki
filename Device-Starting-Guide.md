@@ -12,7 +12,7 @@ YOLOv5: [https://docs.ultralytics.com/yolov5/](https://docs.ultralytics.com/yolo
  7. To verify the installation, open a command prompt or terminal and run nvcc --version to check the CUDA compiler version.
 
 ## 2. Clone Our Git Repository (Using Download .zip)
- 1. Go to the desired repository page on GitHub.
+ 1. Go to the repository page on GitHub.
  2. On the repository page, click the "Code" button and select "Download ZIP" to download the repository.
  3. Extract the downloaded ZIP file to the desired location.
  4. Open a command prompt or terminal and navigate to the project's folder.
