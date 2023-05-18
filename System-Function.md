@@ -47,7 +47,7 @@ It will be saved on the server as shown in the picture below.
 
 We used Google's Firebase Realtime Database. We judged that the size of the data received from the device is not large, and the real time reflected in real time is important. For this reason, we selected and used the Replime Database instead of the Firebase Database.
 
-Camera Type 1 Device와 Camera Type 2 Device는 서버와 소켓 통신을 이용하여 데이터를 송수신 받습니다.
+Camera Type 1 Device and Camera Type 2 Device use socket communication with the server to send and receive data.
 
 ## Web Page
 
