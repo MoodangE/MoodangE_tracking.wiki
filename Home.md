@@ -1,103 +1,35 @@
-# What is 'MoodangE' ?
-‘**MoodangE**’ is a project to inform students of the location and congestion of Gachon University's eco-bus.
+# Location Detection & Congestion Degree  for Gachon University echo bus
 
-# Introduction
+## Graduation
 
-Gachon University has an eco-bus called 'Moodang'. "Moodang" is a means of transportation in school that many students use. However, the convenience function (notification) is not configured compared to the user. We decided to conduct this project to identify the location of these convenience functions with only one monocular camera and to inform users of the location.
+Our project introduce youtube
 
-# Dataset
-
-Forty-six videos and images were divided into frames to generate images. The created image was directly labeled to create a dataset.
-
-Download dataset link : [https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz](https://app.roboflow.com/ds/980dF7KDLx?key=a7GrFzosPz)
-
-# Youtube
-Our project introduce videos.
 - [Graduation Project 1](https://youtu.be/Z9AtBayaxu8)
 - [Graduation Project 2](https://youtu.be/66w46SFHL2k)
+- Graduation Project 3
 
+---
 
-# Demonstration
+## Abstract
 
-**Install**
-```bash
-git clone https://github.com/MoodangE/MoodangE_tracking  # clone
-cd MoodangE_tracking
-pip install -r requirements.txt  # install
-```
+As part of school welfare, Gachon University has an eco-bus (hereinafter referred to as moodang) that travels around the campus. Compared to the limited number of moodang, there are many situations in which users occur. In this situation, the location of the moodang and the number of people waiting are unknown until you check the bus stop yourself. This document proposes a project in which a shaman tells you the location of a location. The camera is attached to the shaman to predict the location according to the surrounding objects, and the camera is installed at the stop to calculate the congestion level and provide information through the web page.
 
-</details>
+## Demo
 
-<br/>
-
-
-<details open>
-<summary>Inference with tracking.py</summary>
-
-`tracking.py` runs inference on a variety of sources,
-downloading [models](https://github.com/ultralytics/yolov5/tree/master/models) automatically from the latest
-YOLOv5 [release](https://github.com/ultralytics/yolov5/releases) and saving results to `runs/detect`.
-
-<br/>
-
-**Command Format**
-- Save Results as Image Using webcam
-
-   ```bash
-   python tracking_cam.py --source 0 # webcam
-   ```
-
-- Save Results as Image Using Video file
-
-   ```bash
-   python tracking_cam.py --source "path/vid.mp4" --view-img # video
-   ```
-
-- Command Format about save results as image using 'custom weights' 
-   ```bash
-   python tracking_cam.py --weights "path/custom_weight.pt" --data "path/custom_yaml.yaml" --source "path\vide.mp4" --view-img
-   ```
-<br/>
-
-**Test Command (Prediction of Gachon University's Location)**
-
-* When collecting information to track your location, it is recommended that you collect it for about 5 seconds.<br>
-  Ex) FPS = 30, 
-
-- Save Results (Prediction of Gachon University's Location) as Image Using '_custom weights_'
-   ```bash
-   python tracking_cam.py --weights best_1107.pt --data yolov5/customDataset/gachon_road.yaml --source 0 --view-img
-   ```
-
-- Save Result (Prediction of Gachon University's Location) as Text Using '_custom weights_'
-   ```bash
-   python tracking_location.py --weights best_1107.pt --data yolov5/customDataset/gachon_road.yaml --source 0 --view-img
-   ```
-
-
-<br/>
-
-
-**Train**
-
-1. Change wandb run name in `yolov5/train.py`
-
-
-2. Use this command to run training
-   ```bash
-   cd yolov5
-   python train.py --img 1920 --batch 4 --epochs 100 --data customDataset/gachon_road.yaml --cfg models/yolov5s.yaml --weights weights/yolov5s.pt
-   ```
-
-
-<br/>
-
-<details>
-<summary>Implements Reference</summary>
-
-+ [tensorturtle/classy-sort-yolov5](https://github.com/tensorturtle/classy-sort-yolov5) : See How to Configure Two
-  Repositories
-+ [ultralytics/YOLOv5]( https://github.com/ultralytics/yolov5) : With No Modifications
-+ [abewley/SORT](https://github.com/abewley/sort) : With minor Modifications
-
-</details>
+1. Device installed on the moodang (Camera Type 1 Device)
+    - The moodang recognizes objects located in the path
+    - Prediction of location based on recognized objects
+    - Send predicted results to the server
+    
+2. Device installed at the stop (Camera Type 2 Device)
+    - Recognize people who are within camera recognition
+    - Identify the number of people by categorizing only those who are waiting
+    - Send congestion level and headcount to server
+    
+3. Web page
+    - Receiving the location and stop congestion of the shaman from the server
+    - Indication of the location of the moodang located in the upward (Jungmun → AI Hall) path and the congestion level of the main gate
+    - Indication of the location of the moodang located in the downstream (AI pipe → main gate) route and the congestion of the AI pipe stop
+    - Provides information on moodang and congestion criteria
+    - Example   
+     <img width="200" alt="webpage1" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/66dcdbdf-ba4a-4875-a977-0f20df078866"> <img width="200" alt="webpage2" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/746ef642-be3f-4a24-885f-2fcde82e3991"> <img width="200" alt="webpage3" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/9ac8047e-ddfb-4b35-bc3d-9723bd5005ff">
