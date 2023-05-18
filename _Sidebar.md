@@ -10,10 +10,10 @@
  1. [Starting Guide]()
  2. [API Documentation]()
 
-    > * [YOLOv5]()
-    > * [SORT]()
-    > * [Firebase]()
+> * [YOLOv5]()
+> * [SORT]()
+> * [Firebase]()
 
 # Web Page
- 2. [React]()
- 3. [Friebase Hosting]()
+ 1. [React]()
+ 2. [Friebase Hosting]()
