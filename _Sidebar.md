@@ -7,13 +7,14 @@
  5. [Marketing](https://github.com/MoodangE/MoodangE_tracking/wiki/Marketing)
 
 # Guide & API
- 1. [Starting Guide]()
- 2. [API Documentation]()
+ 1. [Starting Guide](https://github.com/MoodangE/MoodangE_tracking/wiki/Device-Starting-Guide)
+ 2. [API Documentation](https://github.com/MoodangE/MoodangE_tracking/wiki/Device-API-Documentation)
 
-> * [YOLOv5]()
-> * [SORT]()
-> * [Firebase]()
+> * [YOLOv5](https://github.com/MoodangE/MoodangE_tracking/wiki/YOLOv5)
+> * [SORT](https://github.com/MoodangE/MoodangE_tracking/wiki/SORT)
+> * [Firebase Realtime Database](https://github.com/MoodangE/MoodangE_tracking/wiki/Firebase-Realtime-Database)
 
 # Web Page
- 1. [React]()
- 2. [Friebase Hosting]()
+ 1. [Starting Guide](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-Starting-Guide)
+ 2. [API Documentation](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-API-Documentation)
+> * [Friebase Hosting](https://github.com/MoodangE/MoodangE_tracking/wiki/Firebase-Hosting)
