@@ -49,6 +49,44 @@ The following parameters are specific to detecting description:
 
 # tracking_location_db.py
 
+This function parses command-line arguments and returns the parsed options.
+
+### Parameters
+
+- `--weights` (default: 'best.pt'): Path(s) to the model.
+- `--source` (default: 'yolov5/data/images'): File, directory, URL, or glob for the input source. Use '0' for webcam.
+- `--data` (default: 'yolov5/customDataset/gachon_road.yaml'): (Optional) Path to the custom dataset YAML file.
+- `--imgsz`, `--img`, `--img-size` (default: [640]): Size of the input images for inference, specified as height and width.
+- `--conf-thres` (default: 0.3): Confidence threshold for object detection.
+- `--iou-thres` (default: 0.4): Intersection over Union (IoU) threshold for non-maximum suppression (NMS).
+- `--max-det` (default: 1000): Maximum number of detections per image.
+- `--device` (default: ''): Device for inference. Use 'cuda:0' for GPU or 'cpu' for CPU.
+- `--classes`: Filter the detections by class. Specify the class indices after '--classes'. Example: `--classes 0 2 3`.
+- `--agnostic-nms`: Use class-agnostic NMS.
+- `--augment`: Use augmented inference.
+- `--visualize`: Visualize features.
+- `--dnn`: Use OpenCV DNN for ONNX inference.
+
+### SORT Parameters
+
+The following parameters are specific to the SORT algorithm for object tracking:
+
+- `--sort-max-age` (default: 5): Maximum number of frames to keep tracking an object even if it is occluded or not detected.
+- `--sort-min-hits` (default: 2): Start tracking an object only after it has been detected a certain number of times.
+- `--sort-iou-thresh` (default: 0.1): Intersection-over-Union (IoU) threshold between two frames for association.
+
+### Detecting Description Parameters
+
+The following parameters are specific to detecting description:
+
+- `--start-point` (default: 'AI'): Category of the starting point. Available options: 'MainGate', 'Tunnel', 'Education', 'EduMainLib', 'Student', 'AI', 'MainLib', 'Rotary', 'Art'.
+- `--sum-time` (default: 5.0): Designated time in seconds based on an image with an FPS of 30.
+- `--bus-id` (default: 'moodang_1'): Bus number ('moodang_1') or device MAC number.
+- `--bus-power` (default: True): Indicates whether the bus is starting or not, in boolean form.
+
+***
+
+
 # tracking_person_cam.py
 
 # tracking_person_db.py
