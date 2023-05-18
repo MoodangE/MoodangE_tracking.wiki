@@ -1,5 +1,7 @@
 # tracking_location_cam.py
 
+A file containing a location prediction algorithm. It is implemented to store the captured image and send the results from the algorithm to the server.
+
 This function parses command-line arguments and returns the parsed options.
 
 ### YOLOv5 Parameters
@@ -49,6 +51,8 @@ The following parameters are specific to detecting description:
 
 # tracking_location_db.py
 
+A file containing a location prediction algorithm. The speed of computation has been improved by implementing to send only the results from the algorithm to the server without storing the captured images.
+
 This function parses command-line arguments and returns the parsed options.
 
 ### YOLOv5 Parameters
@@ -88,6 +92,8 @@ The following parameters are specific to detecting description:
 
 
 # tracking_person_cam.py
+
+File containing congestion calculation algorithms. It is implemented to store the captured image and send the results from the algorithm to the server.
 
 This function parses command-line arguments and returns the parsed options.
 
@@ -136,6 +142,8 @@ The following parameters are specific to detecting description:
 
 
 # tracking_person_db.py
+
+File containing congestion calculation algorithms. The speed of computation has been improved by implementing to send only the results from the algorithm to the server without storing the captured images.
 
 This function parses command-line arguments and returns the parsed options.
 
