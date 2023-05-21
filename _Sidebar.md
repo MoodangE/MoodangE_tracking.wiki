@@ -15,4 +15,5 @@
 > * [Firebase Realtime Database](https://github.com/MoodangE/MoodangE_tracking/wiki/Firebase-Realtime-Database)
 
 # Web Page
- 1. [Starting Guide](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-Starting-Guide)
+ 1. [Access](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-Access)
+ 2. [Hosting Guide](https://github.com/MoodangE/MoodangE_tracking/wiki/Web-Page-Hosting-Guide)
