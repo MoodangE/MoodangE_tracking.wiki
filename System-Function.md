@@ -8,7 +8,7 @@ The sequence of implementations is described.
 
 <img alt="yolov5_logo" src="https://github.com/MoodangE/MoodangE_tracking/assets/71388566/9f51ce43-f909-4988-b6de-f4854b5ec9d6">
 
-물체 탐지는 오픈 소소인 YOLOv5를 기반으로 합니다.
+Object detection is based on YOLOv5, an open source.
 
 1. Use YOLOv5 to obtain bounding boxes of detected objects.
 
