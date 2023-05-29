@@ -1,4 +1,4 @@
-# Location Detection & Congestion Degree  for Gachon University echo bus
+# Localization & Congestion Degree for Gachon University echo bus
 
  1. [Localization & Congestion Degree for Gachon University echo bus](https://github.com/MoodangE/MoodangE_tracking/wiki)
  2. [Introduction](https://github.com/MoodangE/MoodangE_tracking/wiki/Introduction)
