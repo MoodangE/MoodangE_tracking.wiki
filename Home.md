@@ -1,4 +1,4 @@
-# Location Detection & Congestion Degree  for Gachon University echo bus
+# Localization & Congestion Degree for Gachon University echo bus
 
 ## Graduation
 
